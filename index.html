@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameArena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="GameArena home">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">GameArena</span>
+        </a>
+
+        <ul class="nav-links" role="list" aria-label="Site sections">
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#games">OUR GAMES</a></li>
+          <li><a class="nav-link" href="#what-we-do">What We Do</a></li>
+          <li><a class="nav-link" href="#team">Our Team</a></li>
+          <li><a class="nav-link" href="#contact">Contact Us</a></li>
+        </ul>
+
+        <div class="nav-actions" aria-label="User actions">
+          <button class="icon-btn" type="button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22a2.5 2.5 0 0 0 2.4-2H9.6A2.5 2.5 0 0 0 12 22Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M18 16V11a6 6 0 0 0-12 0v5L4.5 18.2V19h15v-.8L18 16Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button class="icon-btn" type="button" aria-label="Messages">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4.5 5.5h15v10.5H8L4.5 19V5.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M8 9h8M8 12h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <a class="btn btn--nav-signin" href="#signin">Sign In</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <h1 class="hero__title hero__title--stack">
+              <span class="hero__titleLine">THE ULTIMATE</span>
+              <span class="hero__titleLine hero__titleLine--accent">GAMING</span>
+              <span class="hero__titleLine">EXPERIENCE</span>
+            </h1>
+            <p class="hero__lead">
+              Join millions of gamers worldwide in the most competitive eSports tournaments. Experience next-level gaming with
+              cutting-edge technology and endless possibilities.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#games">Start Gaming Now</a>
+              <a class="btn btn--secondary" href="#tournaments">Watch Tournaments</a>
+            </div>
+          </div>
+
+          <div class="hero__media" aria-label="Hero image">
+            <div class="hero__mediaInner" aria-hidden="true">
+              <img
+                class="hero__img"
+                src="./image/hero-img-C0b4IWtS.png"
+                alt="Professional esports player gaming setup with RGB keyboard and multiple monitors"
+                loading="eager"
+              >
+            </div>
+            <div class="hero__badge" aria-label="Active Players">
+              <div class="badge">
+                <div class="badge__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M7 4h2v3h6V4h2v3h2v4c0 4.4-3 7.9-7 7.9S5 15.4 5 11V7h2V4Z" fill="currentColor" opacity=".95"/>
+                  </svg>
+                </div>
+                <div class="badge__text">
+                  <div class="badge__label">Active Players</div>
+                  <div class="badge__value">2.5M+</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games" aria-label="Our Games">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">OUR GAMES</p>
+          <h2 class="section-title">Our Latest Games</h2>
+        </div>
+
+        <section class="games" aria-label="Games carousel">
+          <input class="games__state" type="radio" name="gamesSlide" id="games-slide-1" checked>
+          <input class="games__state" type="radio" name="gamesSlide" id="games-slide-2">
+
+          <div class="games__viewport" aria-label="Games viewport">
+            <div class="games__track" aria-label="Games track">
+              <article class="game-card">
+                <div class="game-card__media">
+                  <img src="./image/latest-games-1-CfV33bjK.png" alt="Alien Companions artwork" loading="lazy">
+                </div>
+                <div class="game-card__body">
+                  <p class="game-card__tags">ADVENTURE MULTIPLAYER</p>
+                  <h3 class="game-card__title">Alien Companions</h3>
+                </div>
+              </article>
+
+              <article class="game-card">
+                <div class="game-card__media">
+                  <img src="./image/latest-games-2-DcGt1MOH.png" alt="Cyber Run 2099 artwork" loading="lazy">
+                </div>
+                <div class="game-card__body">
+                  <p class="game-card__tags">RACING SCI-FI</p>
+                  <h3 class="game-card__title">Cyber Run 2099</h3>
+                </div>
+              </article>
+
+              <article class="game-card">
+                <div class="game-card__media">
+                  <img src="./image/latest-games-3-3PuaZ95E.png" alt="The Legend of Zelda artwork" loading="lazy">
+                </div>
+                <div class="game-card__body">
+                  <p class="game-card__tags">ACTION GEFORCE</p>
+                  <h3 class="game-card__title">The Legend of Zelda: Tears of the Kingdom</h3>
+                </div>
+              </article>
+
+              <article class="game-card">
+                <div class="game-card__media">
+                  <img src="./image/latest-games-4-DCWGKdgP.png" alt="Aetheria Chronicles artwork" loading="lazy">
+                </div>
+                <div class="game-card__body">
+                  <p class="game-card__tags">RPG FANTASY</p>
+                  <h3 class="game-card__title">Aetheria Chronicles</h3>
+                </div>
+              </article>
+
+              <article class="game-card">
+                <div class="game-card__media">
+                  <img src="./image/latest-games-5-D0uhM4CW.png" alt="Warfront Protocol artwork" loading="lazy">
+                </div>
+                <div class="game-card__body">
+                  <p class="game-card__tags">SHOOTER CO-OP</p>
+                  <h3 class="game-card__title">Warfront Protocol</h3>
+                </div>
+              </article>
+
+              <article class="game-card">
+                <div class="game-card__media">
+                  <img src="./image/latest-games-6-CJaIm3nW.png" alt="Shot Striker artwork" loading="lazy">
+                </div>
+                <div class="game-card__body">
+                  <p class="game-card__tags">FOOTBALL FANTASY</p>
+                  <h3 class="game-card__title">Shot Striker</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="games__controls" aria-label="Carousel controls">
+            <div class="games__controlsSet games__controlsSet--1" aria-hidden="true">
+              <label class="games__arrow games__arrow--prev is-disabled" for="games-slide-1" tabindex="-1" aria-label="Previous games">
+                <span aria-hidden="true">←</span>
+              </label>
+              <label class="games__arrow games__arrow--next" for="games-slide-2" aria-label="Next games">
+                <span aria-hidden="true">→</span>
+              </label>
+            <a class="games__cta" href="#games">VIEW ALL GAMES</a>
+            </div>
+            <div class="games__controlsSet games__controlsSet--2" aria-hidden="true">
+              <label class="games__arrow games__arrow--prev" for="games-slide-1" aria-label="Previous games">
+                <span aria-hidden="true">←</span>
+              </label>
+              <label class="games__arrow games__arrow--next is-disabled" for="games-slide-2" tabindex="-1" aria-label="Next games">
+                <span aria-hidden="true">→</span>
+              </label>
+            <a class="games__cta" href="#games">VIEW ALL GAMES</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="what-we-do" aria-label="What We Do">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">WHAT WE DO</p>
+          <h2 class="section-title section-title--what">
+            More Than Just Games<br>
+            We Build <span class="text-accent">Interactive</span> Journeys
+          </h2>
+        </div>
+
+        <div class="what-grid" aria-label="Services">
+          <article class="what-card">
+            <div class="what-card__icon" aria-hidden="true">🖥</div>
+            <h3 class="what-card__title">PC Game<br>Development</h3>
+          </article>
+          <article class="what-card what-card--active">
+            <div class="what-card__icon" aria-hidden="true">📱</div>
+            <h3 class="what-card__title">Mobile Game<br>Development</h3>
+          </article>
+          <article class="what-card what-card--image" aria-label="Controller illustration">
+            <img class="what-card__img" src="./image/what-we-do-1-DuZnkwGW.png" alt="" loading="lazy">
+          </article>
+          <article class="what-card">
+            <div class="what-card__icon" aria-hidden="true">🥽</div>
+            <h3 class="what-card__title">AR/VR<br>Solutions</h3>
+          </article>
+
+          <article class="what-card">
+            <div class="what-card__icon" aria-hidden="true">🎨</div>
+            <h3 class="what-card__title">AR/VR<br>Design</h3>
+          </article>
+          <article class="what-card what-card--image" aria-label="Character illustration">
+            <img class="what-card__img" src="./image/what-we-do-2-DVAo6agz.png" alt="" loading="lazy">
+          </article>
+          <article class="what-card">
+            <div class="what-card__icon" aria-hidden="true">🎮</div>
+            <h3 class="what-card__title">PS4 Game<br>Development</h3>
+          </article>
+          <article class="what-card">
+            <div class="what-card__icon" aria-hidden="true">🧊</div>
+            <h3 class="what-card__title">3D<br>Modelings</h3>
+          </article>
+        </div>
+
+        <div class="what-divider" aria-hidden="true"></div>
+
+ 
+        <section class="marquee" aria-label="Partner logos">
+          <div class="marquee__row marquee__row--left">
+            <div class="marquee__track">
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-3-CczztP90.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-8-BuH3qQns.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+            </div>
+          </div>
+
+          <div class="marquee__row marquee__row--right">
+            <div class="marquee__track">
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+              <div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-4-CqgtpirC.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-7-DSTdzFnp.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-9-btJ2eZYX.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-1-ByM-Sex8.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-2-0gIktwSm.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div><div class="logo-chip"><img class="logo-chip__img" src="./image/logo-6-DcGD8G7v.jpg" alt="" loading="lazy" decoding="async" width="78" height="78"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" id="team" aria-label="Our Team">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">OUR TEAM</p>
+          <h2 class="section-title">Our Best Team Members</h2>
+          <p class="section-subtitle">Meet the professional gamers and experts behind our success</p>
+        </div>
+
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/bw1.png" alt="Alex Phantom Chen portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-1-Bk0fx3lX.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">Alex "Phantom" Chen</h3>
+                <p class="team-role">Pro Player - VALORANT</p>
+                <p class="team-meta">World Champion 2023</p>
+              </div>
+              <div class="team-side" aria-hidden="true">PHANTOM</div>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/avatar-2-DSM5R69_2.png" alt="Ali Nova Ahmed portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-2-DSM5R69_.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">Ali "Nova" Ahmed</h3>
+                <p class="team-role">Pro Player - League of Legends</p>
+                <p class="team-meta">MVP 2023 Season</p>
+              </div>
+              <div class="team-side" aria-hidden="true">NOVA</div>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/avatar-3-CISh2V2J 2.png" alt="Marcus Viper Rodriguez portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-3-CISh2V2J.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">Marcus "Viper" Rodriguez</h3>
+                <p class="team-role">Head Coach - CS:GO</p>
+                <p class="team-meta">5x Major Winner</p>
+              </div>
+              <div class="team-side" aria-hidden="true">VIPER</div>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/avatar-4-BCbP093U 2.png" alt="Seif Saga Usama portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-4-BCbP093U.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">Seif "Saga" Usama</h3>
+                <p class="team-role">Strategic Analyst</p>
+                <p class="team-meta">Data Science Expert</p>
+              </div>
+              <div class="team-side" aria-hidden="true">SAGA</div>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/avatar-5-CKJm2Bjf 2.png" alt="Jake Storm Wilson portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-5-CKJm2Bjf.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">Jake "Storm" Wilson</h3>
+                <p class="team-role">Pro Player - Apex Legends</p>
+                <p class="team-meta">Rising Star 2023</p>
+              </div>
+              <div class="team-side" aria-hidden="true">STORM</div>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/avatar-6-BC4VdJS3.png" alt="David Titan Park portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-6-BC4VdJS3.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">David "Titan" Park</h3>
+                <p class="team-role">Team Captain - Dota 2</p>
+                <p class="team-meta">The International Winner</p>
+              </div>
+              <div class="team-side" aria-hidden="true">TITAN</div>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/avatar-7-B1LKlfbK 2.png" alt="Khaled Phoenix Ali portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-7-B1LKlfbK.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">Khaled "Phoenix" Ali</h3>
+                <p class="team-role">Content Creator</p>
+                <p class="team-meta">2M+ Followers</p>
+              </div>
+              <div class="team-side" aria-hidden="true">PHOENIX</div>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-card__avatar">
+              <img class="team-img team-img--bw" src="./image/avatar-8-DlHfYIx6 2.png" alt="Ryan Ghost Miller portrait" loading="lazy">
+              <img class="team-img team-img--color" src="./image/avatar-8-DlHfYIx6.png" alt="" aria-hidden="true" loading="lazy">
+              <div class="team-overlay" aria-hidden="true">
+                <h3 class="team-name">Ryan "Ghost" Miller</h3>
+                <p class="team-role">Team Manager</p>
+                <p class="team-meta">Operations Lead</p>
+              </div>
+              <div class="team-side" aria-hidden="true">GHOST</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact" aria-label="Contact Us">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">CONTACT US</p>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Have questions or need support? We're here to help!</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards" aria-label="Contact information">
+            <article class="info-card info-card--icon">
+              <div class="info-ico" aria-hidden="true">📍</div>
+              <div class="info-body">
+                <h3 class="info-card__title">Our Location</h3>
+                <p class="info-card__text">123 Gaming Street, Esports City, EC 12345</p>
+              </div>
+            </article>
+            <article class="info-card info-card--icon">
+              <div class="info-ico" aria-hidden="true">📞</div>
+              <div class="info-body">
+                <h3 class="info-card__title">Phone Number</h3>
+                <p class="info-card__text">+1 (555) 123-4567</p>
+              </div>
+            </article>
+            <article class="info-card info-card--icon">
+              <div class="info-ico" aria-hidden="true">✉️</div>
+              <div class="info-body">
+                <h3 class="info-card__title">Email Address</h3>
+                <p class="info-card__text">contact@gamearena.com</p>
+              </div>
+            </article>
+            <article class="info-card info-card--community">
+              <div class="info-body">
+                <h3 class="info-card__title">Join Our Community</h3>
+                <p class="info-card__text">Connect with us on social media for the latest updates</p>
+                <div class="socials" aria-label="Social links">
+                  <a class="social-btn" href="#x" aria-label="X">X</a>
+                  <a class="social-btn" href="#ig" aria-label="Instagram">IG</a>
+                  <a class="social-btn" href="#yt" aria-label="YouTube">YT</a>
+                  <a class="social-btn" href="#in" aria-label="LinkedIn">IN</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <form class="contact-form" aria-label="Send us a message">
+            <h3 class="contact-form__title">Send us a Message</h3>
+            <div class="form-grid">
+              <label class="field">
+                <span class="field__label">First Name</span>
+                <input class="field__control" type="text" name="firstName" placeholder="Your first name" required>
+              </label>
+              <label class="field">
+                <span class="field__label">Last Name</span>
+                <input class="field__control" type="text" name="lastName" placeholder="Your last name" required>
+              </label>
+              <label class="field field--full">
+                <span class="field__label">Email Address</span>
+                <input class="field__control" type="email" name="email" placeholder="your@email.com" required>
+              </label>
+              <label class="field field--full">
+                <span class="field__label">Subject</span>
+                <select class="field__control" name="subject" required>
+                  <option value="">General Inquiry</option>
+                  <option value="tournament">Tournament Support</option>
+                  <option value="technical">Technical Issue</option>
+                  <option value="partnership">Partnership</option>
+                  <option value="media">Media Request</option>
+                </select>
+              </label>
+              <label class="field field--full">
+                <span class="field__label">Message</span>
+                <textarea class="field__control field__control--textarea" name="message" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+              </label>
+              <label class="check field--full">
+                <input class="check__box" type="checkbox" name="newsletter">
+                <span class="check__text">Subscribe to our newsletter for gaming updates</span>
+              </label>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">
+              Send Message
+              <span aria-hidden="true">↗</span>
+            </button>
+
+            <div class="contact-stats contact-stats--inCard" aria-label="Support stats">
+              <div class="support-stat">
+                <div class="support-stat__value">24/7</div>
+                <div class="support-stat__label">Support Available</div>
+              </div>
+              <div class="support-stat">
+                <div class="support-stat__value">&lt;1hr</div>
+                <div class="support-stat__label">Average Response</div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brandTop" aria-label="GameArena">
+            <span class="footer__mark" aria-hidden="true"></span>
+            <div class="footer__title">GameArena</div>
+          </div>
+          <p class="footer__desc">
+            The ultimate destination for competitive gaming, esports tournaments, and gaming community.
+          </p>
+          <div class="footer__socials" aria-label="Social links">
+            <a class="footer__social" href="#x" aria-label="X">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M18.8 3H21l-6.8 7.8L22 21h-6.2l-4.8-6.1L5.6 21H3.4l7.3-8.4L2 3h6.3l4.4 5.6L18.8 3Zm-2.2 16h1.7L7.3 5H5.5l11.1 14Z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a class="footer__social" href="#fb" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13.8 21v-7h2.3l.4-2.7h-2.7V9.6c0-.8.2-1.3 1.4-1.3H16.3V5.9c-.6-.1-1.5-.2-2.6-.2-2.6 0-4.4 1.6-4.4 4.5v1.1H6.9V14h2.4v7h4.5Z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a class="footer__social" href="#ig" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.5 2.8h9A4.7 4.7 0 0 1 21.2 7.5v9A4.7 4.7 0 0 1 16.5 21.2h-9A4.7 4.7 0 0 1 2.8 16.5v-9A4.7 4.7 0 0 1 7.5 2.8Zm0 1.8A2.9 2.9 0 0 0 4.6 7.5v9a2.9 2.9 0 0 0 2.9 2.9h9a2.9 2.9 0 0 0 2.9-2.9v-9a2.9 2.9 0 0 0-2.9-2.9h-9Zm4.5 3.5a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8Zm0 1.8a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2Zm5.1-.9a1 1 0 1 1 0 2.1 1 1 0 0 1 0-2.1Z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a class="footer__social" href="#yt" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.7 4.6 12 4.6 12 4.6s-5.7 0-7.5.5A3 3 0 0 0 2.4 7.2 31.5 31.5 0 0 0 2 12c0 1.6.1 3.2.4 4.8a3 3 0 0 0 2.1 2.1c1.8.5 7.5.5 7.5.5s5.7 0 7.5-.5a3 3 0 0 0 2.1-2.1c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8ZM10.3 15V9l5.2 3-5.2 3Z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a class="footer__social" href="#tw" aria-label="Twitch">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 3h18v11.2l-4.5 4.6H14l-2.6 2.4H8.7v-2.4H5.2V6.6L4 3Zm2.7 4.5v9.3h3.1v2.1l2.2-2.1h4.2l3.1-3.1V5.2H6.7l0 2.3Zm9 1.4h1.8v5.2h-1.8V8.9Zm-4.6 0h1.8v5.2h-1.8V8.9Z" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer games">
+          <div class="footer__head">Games</div>
+          <a class="footer__link" href="#games">VALORANT</a>
+          <a class="footer__link" href="#games">League of Legends</a>
+          <a class="footer__link" href="#games">CS:GO</a>
+          <a class="footer__link" href="#games">Dota 2</a>
+          <a class="footer__link" href="#games">Apex Legends</a>
+        </nav>
+
+        <nav class="footer__col" id="tournaments" aria-label="Footer tournaments">
+          <div class="footer__head">Tournaments</div>
+          <a class="footer__link" href="#tournaments">Upcoming Events</a>
+          <a class="footer__link" href="#tournaments">Live Matches</a>
+          <a class="footer__link" href="#tournaments">Results</a>
+          <a class="footer__link" href="#tournaments">Rankings</a>
+          <a class="footer__link" href="#tournaments">Schedule</a>
+        </nav>
+
+        <nav class="footer__col" aria-label="Footer support">
+          <div class="footer__head">Support</div>
+          <a class="footer__link" href="#contact">Help Center</a>
+          <a class="footer__link" href="#contact">Contact Us</a>
+          <a class="footer__link" href="#contact">Bug Reports</a>
+          <a class="footer__link" href="#contact">Feature Requests</a>
+          <a class="footer__link" href="#contact">Community Guidelines</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 GameArena. All rights reserved.</p>
+        <div class="footer__legal" aria-label="Legal">
+          <a class="footer__link" href="#privacy">Privacy Policy</a>
+          <a class="footer__link" href="#terms">Terms of Service</a>
+          <a class="footer__link" href="#cookies">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      try {
+        const header = document.querySelector('.site-header');
+        const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+        const sectionIds = ['home', 'games', 'what-we-do', 'team', 'contact'];
+        const sections = sectionIds
+          .map((id) => document.getElementById(id))
+          .filter(Boolean);
+
+        function setActive(id) {
+          navLinks.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === `#${id}`));
+        }
+
+        setActive('home');
+
+        navLinks.forEach((a) => {
+          a.addEventListener('click', () => {
+            const href = a.getAttribute('href') || '';
+            if (href.startsWith('#')) setActive(href.slice(1));
+          });
+        });
+
+        if (!('IntersectionObserver' in window)) return;
+
+        const headerH = header ? Math.round(header.getBoundingClientRect().height) : 64;
+        const io = new IntersectionObserver(
+          (entries) => {
+            const visible = entries
+              .filter((e) => e.isIntersecting)
+              .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+            if (visible && visible.target && visible.target.id) {
+              setActive(visible.target.id);
+            }
+          },
+          {
+            root: null,
+            rootMargin: `-${headerH + 10}px 0px -55% 0px`,
+            threshold: [0.1, 0.25, 0.5],
+          }
+        );
+
+        sections.forEach((s) => io.observe(s));
+      } catch (e) {
+      }
+    })();
+  </script>
+</body>
+</html>
